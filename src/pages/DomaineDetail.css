@@ -1,0 +1,416 @@
+/* ── Heading bar : nom du domaine + chevron ── */
+.domaine-heading-bar {
+  position: relative;
+  margin-bottom: 1.25rem;
+}
+
+.domaine-heading-trigger {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  color: var(--logo-color);
+}
+
+.domaine-heading-title {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: var(--logo-color);
+  margin: 0;
+  line-height: 1.2;
+  text-align: left;
+}
+
+.domaine-heading-chevron {
+  transition: transform 0.25s ease;
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.domaine-heading-chevron.open {
+  transform: rotate(180deg);
+}
+
+/* ── Dropdown domaines ── */
+.domaine-dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  background: white;
+  border: 1.5px solid var(--logo-color);
+  border-radius: 10px;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.10);
+  z-index: 100;
+  min-width: 300px;
+  padding: 0.4rem 0;
+  animation: fadeIn 0.15s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.domaine-dropdown-item {
+  display: block;
+  padding: 0.55rem 1.1rem;
+  text-decoration: none;
+  font-size: 0.9rem;
+  color: var(--logo-color);
+  transition: background-color 0.15s;
+}
+
+.domaine-dropdown-item:hover {
+  background-color: rgba(0,0,0,0.04);
+}
+
+.domaine-dropdown-item.active {
+  font-weight: 700;
+}
+
+/* ── Ancre de scroll ── */
+.domaine-scroll-anchor {
+  scroll-margin-top: 160px;
+}
+
+/* ── Livre double-page ── */
+.domaine-spread {
+  display: flex;
+  align-items: stretch;
+  min-height: 480px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow:
+    0 4px 32px rgba(0, 0, 0, 0.09),
+    0 1px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* ── Panneau gauche : titre + sommaire ── */
+.domaine-left {
+  width: 220px;
+  flex-shrink: 0;
+  background: #f7f4f0;
+  padding: 1.75rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.domaine-left-subtitle {
+  font-size: 0.85rem;
+  color: var(--tercery-grey-color);
+  font-style: italic;
+  line-height: 1.6;
+  margin: 0 0 0.75rem;
+}
+
+.domaine-left-divider {
+  height: 1px;
+  background: #e0d9d1;
+  margin-bottom: 1rem;
+}
+
+/* Sommaire cliquable */
+.domaine-chapters {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.domaine-chapter {
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  font-size: 0.82rem;
+  line-height: 1.4;
+  color: var(--tercery-grey-color);
+  padding: 0.35rem 0.6rem;
+  border-radius: 6px;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.domaine-chapter:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+  color: var(--logo-color);
+}
+
+.domaine-chapter.active {
+  background-color: var(--logo-color);
+  color: white;
+  font-weight: 600;
+}
+
+/* ── Reliure centrale ── */
+.domaine-spine {
+  width: 2px;
+  flex-shrink: 0;
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.08),
+    rgba(0, 0, 0, 0.03)
+  );
+  box-shadow:
+    inset -2px 0 6px rgba(0, 0, 0, 0.06),
+    inset 2px 0 6px rgba(0, 0, 0, 0.06);
+}
+
+/* ── Panneau droit : contenu ── */
+.domaine-right {
+  flex: 1;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+/* ── Page animée ── */
+.domaine-page {
+  flex: 1;
+  padding: 2.25rem 2.5rem 1.5rem;
+  overflow: hidden;
+}
+
+.domaine-page[data-dir="forward"] {
+  animation: slideInRight 0.3s ease;
+}
+
+.domaine-page[data-dir="back"] {
+  animation: slideInLeft 0.3s ease;
+}
+
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(28px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-28px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* ── Contenu page couverture ── */
+.domaine-page-cover p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #3a3a3a;
+  margin-bottom: 1rem;
+}
+
+.domaine-page-cover p:last-child { margin-bottom: 0; }
+
+/* ── Pages de section ── */
+.domaine-section-heading {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--logo-color);
+  margin: 0 0 1.1rem;
+  line-height: 1.35;
+}
+
+.domaine-section-body p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #3a3a3a;
+  margin-bottom: 1rem;
+}
+
+.domaine-section-body p:last-child { margin-bottom: 0; }
+
+/* ── Page témoignage ── */
+.domaine-testimonial {
+  border-left: 4px solid var(--logo-color);
+  margin: 0 0 1.25rem;
+  padding: 0.9rem 1.25rem;
+  background-color: #f9f8f6;
+  border-radius: 0 10px 10px 0;
+}
+
+.domaine-testimonial p {
+  font-size: 1rem;
+  font-style: italic;
+  line-height: 1.8;
+  color: var(--tercery-grey-color);
+  margin: 0;
+}
+
+.domaine-testimonial p::before {
+  content: '\201C';
+  font-size: 1.4rem;
+  line-height: 0;
+  vertical-align: -0.4em;
+  margin-right: 0.2em;
+  color: var(--logo-color);
+}
+
+.domaine-testimonial p::after {
+  content: '\201D';
+  font-size: 1.4rem;
+  line-height: 0;
+  vertical-align: -0.4em;
+  margin-left: 0.2em;
+  color: var(--logo-color);
+}
+
+.domaine-testimonial-note {
+  font-size: 0.9rem;
+  color: var(--tercery-grey-color);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ── Page CTA ── */
+.domaine-page-cta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex: 1;
+  padding: 2rem 1rem;
+  min-height: 280px;
+}
+
+.domaine-cta-heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--logo-color);
+  margin: 0 0 0.75rem;
+  line-height: 1.25;
+}
+
+.domaine-cta-text {
+  color: var(--tercery-grey-color);
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0 0 1.75rem;
+  max-width: 340px;
+}
+
+.domaine-cta-btn {
+  display: inline-block;
+  padding: 0.8rem 2.25rem;
+  background: var(--logo-color);
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.domaine-cta-btn:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+/* ── Pied : flèches + jauge (dans panneau droit) ── */
+.domaine-book-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 1rem 2.5rem 0.85rem;
+  border-top: 1px solid #f0f0f0;
+}
+
+.domaine-footer-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+.domaine-progress-track {
+  flex: 1;
+  height: 3px;
+  background: #e8e8e8;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.domaine-progress-fill {
+  height: 100%;
+  background: var(--logo-color);
+  border-radius: 2px;
+  transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.domaine-book-counter {
+  font-size: 0.7rem;
+  color: var(--tercery-grey-color);
+  letter-spacing: 0.03em;
+}
+
+/* ── Flèches rondes ── */
+.domaine-arrow {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1.5px solid var(--logo-color);
+  background: white;
+  color: var(--logo-color);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  transition: background-color 0.2s, color 0.2s, transform 0.15s;
+  flex-shrink: 0;
+}
+
+.domaine-arrow:hover {
+  background: var(--logo-color);
+  color: white;
+  transform: scale(1.07);
+}
+
+.domaine-arrow.invisible {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ── Responsive mobile ── */
+@media (max-width: 768px) {
+  .domaine-heading-title {
+    font-size: 1.75rem;
+  }
+
+  .domaine-spread {
+    flex-direction: column;
+    min-height: auto;
+  }
+
+  .domaine-left {
+    display: none;
+  }
+
+  .domaine-spine {
+    display: none;
+  }
+
+  .domaine-page {
+    padding: 1.75rem 1.25rem 1rem;
+  }
+
+  .domaine-book-footer {
+    padding: 0.75rem 1.25rem 1.25rem;
+  }
+
+  .domaine-section-heading {
+    font-size: 1.15rem;
+  }
+
+  .domaine-nav {
+    gap: 0.35rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .domaine-nav-link {
+    font-size: 0.75rem;
+    padding: 0.28rem 0.75rem;
+  }
+}

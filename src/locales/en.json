@@ -1,4 +1,4 @@
-{
+﻿{
     "menu": {
       "domaines-de-soins": "Areas of Care",
       "qui-suis-je": "About Me",
@@ -36,13 +36,15 @@
           "target": "domaines-de-soins",
           "items": [
             { "text": "Feel good", "color": "#9ACDFF" },
-            { "text": "Regain your energy", "color": "#76D7C4" },
+            { "text": "Regain your energy", "color": "#76D7C4", "link": "/domaines-de-soins/retrouver-son-energie" },
             { "text": "Soothe painful emotions", "color": "#9ACDFF" },
             { "text": "Release stress and anxieties", "color": "#FFAAA5" },
             { "text": "Release anger", "color": "#9ACDFF" },
             { "text": "Sleep peacefully", "color": "#76D7C4" },
             { "text": "Achieve your goals", "color": "#76D7C4" },
-            { "text": "Relieve chronic pain", "color": "#9ACDFF" }
+            { "text": "Relieve chronic pain", "color": "#9ACDFF", "link": "/domaines-de-soins/maladie-chronique" },
+            { "text": "Loss of a pet", "color": "#FFAAA5", "link": "/domaines-de-soins/perdre-un-animal" },
+            { "text": "Eczema in children", "color": "#9ACDFF", "link": "/domaines-de-soins/eczema-enfant" }
           ]
         },
         "featureSectionWia": {
@@ -176,6 +178,163 @@
                 "image": "/images/site/article/article-20260501.jpg"
             }
         ]
+    },
+    "domaineNavTitle": "Areas of Care",
+    "domaineCtaTitle": "Ready to support you",
+    "domaineCtaText": "Book your session.",
+    "domaineCtaBtn": "Book an appointment",
+    "domaineChapterIntro": "Introduction",
+    "domaineNav": [
+        { "slug": "maladie-chronique", "label": "Chronic illness" },
+        { "slug": "retrouver-son-energie", "label": "Regain your energy" },
+        { "slug": "perdre-un-animal", "label": "Loss of a pet" },
+        { "slug": "eczema-enfant", "label": "Eczema in children" }
+    ],
+    "domaineDetail": {
+        "maladie-chronique": {
+            "title": "Chronic illness",
+            "subtitle": "Taking care of yourself in a different way",
+            "sections": [
+                {
+                    "paragraphs": [
+                        "Are you living with a chronic illness, persistent pain or difficulties that weigh on your daily life? Despite the care and different approaches you have tried, do you still feel the need to find more comfort and serenity?",
+                        "I offer you a personalised energy support to help you take care of yourself differently and promote your well-being."
+                    ]
+                },
+                {
+                    "title": "What is energy?",
+                    "paragraphs": [
+                        "In Eastern energy traditions, energy is considered a force that animates the body and contributes to its balance. It circulates throughout the body, much like blood in the vascular system. Meridians are described as the main pathways for this energy, while chakras are considered energy centres.",
+                        "According to this approach, a harmonious flow of energy contributes to a feeling of balance and well-being."
+                    ]
+                },
+                {
+                    "title": "What can disrupt this flow?",
+                    "paragraphs": [
+                        "Life events can leave a lasting mark on us. An emotional shock, a difficult experience, a trauma or emotions we find hard to accept can leave an imprint on our lived experience.",
+                        "These experiences can affect our emotional balance and how we feel on a daily basis."
+                    ]
+                },
+                {
+                    "title": "How does my support work?",
+                    "paragraphs": [
+                        "Drawing on the various energy techniques I have learned, particularly from Balinese, Chinese, Tibetan and Indian traditions, I offer you an energy assessment and rebalancing tailored to your needs.",
+                        "Depending on your situation, I choose the techniques that seem most appropriate for your support. My intention is to offer you time for yourself, to promote a sense of balance and to help you find greater serenity in your daily life.",
+                        "Each person is unique, so the support is personalised and carried out with respect for your experience and needs. This approach complements your medical care, without replacing it."
+                    ],
+                    "buttonText": "Book an appointment",
+                    "buttonLink": "/",
+                    "buttonTarget": "votre-seance"
+                }
+            ]
+        },
+        "retrouver-son-energie": {
+            "title": "Regain your energy",
+            "subtitle": "What if you took a moment to find yourself again?",
+            "sections": [
+                {
+                    "paragraphs": [
+                        "Do you feel like you're running on empty? You feel tired, drained, sometimes for no apparent reason. Things that used to bring you joy no longer appeal to you. You struggle to find your momentum, your motivation, or simply the pleasure of life's small moments.",
+                        "You may feel the need to pause, to reconnect with yourself and to take care of yourself. I offer you a personalised energy support in a space of listening, gentleness and kindness."
+                    ]
+                },
+                {
+                    "title": "Energy: a different way of approaching well-being",
+                    "paragraphs": [
+                        "In Eastern energy traditions, energy is considered a force that contributes to the overall balance of a person. Meridians, chakras and energy flow are important reference points in various traditions, particularly Chinese and Indian.",
+                        "In this view, life experiences, emotions and difficult periods can be seen as elements that may weaken our inner balance. Energy rebalancing is part of this holistic approach to the person. It invites us to take time for ourselves, to listen to our feelings and to rediscover a sense of harmony."
+                    ]
+                },
+                {
+                    "title": "When life events leave their mark",
+                    "paragraphs": [
+                        "An emotional shock, a difficult ordeal, a period of stress or emotions that we find hard to accept can sometimes continue to weigh on us long after the events. It is not always easy to understand what tires us, what holds us back, or what prevents us from moving forward peacefully.",
+                        "During our sessions, I support you in exploring your feelings, with respect and without judgement. We take the time to identify what concerns you and to find together an approach suited to your needs."
+                    ]
+                },
+                {
+                    "title": "Support tailored to your story",
+                    "paragraphs": [
+                        "Through my learning, I have discovered different practices from Balinese, Chinese, Tibetan and Indian energy traditions. These teachings allow me to offer you personalised support, choosing the techniques most suited to your request.",
+                        "Each session is a privileged moment to reconnect with yourself, welcome your feelings and give yourself the attention that daily life does not always allow.",
+                        "Energy rebalancing is a complementary well-being practice. It does not replace a diagnosis or medical follow-up. If you experience persistent or unusual fatigue, it is important to also investigate the cause with a healthcare professional."
+                    ],
+                    "buttonText": "Book an appointment",
+                    "buttonLink": "/",
+                    "buttonTarget": "votre-seance"
+                }
+            ]
+        },
+        "perdre-un-animal": {
+            "title": "Loss of a pet",
+            "subtitle": "Energy support to help you through the grief of losing your companion",
+            "sections": [
+                {
+                    "paragraphs": [
+                        "You have just lost your pet. You are feeling immense sadness, their absence is unbearable and you are struggling to accept this separation. Your companion shared your daily life, your joys, your routines and sometimes your most difficult moments. Their departure leaves a huge void, and it can be hard to find your balance again.",
+                        "The grief of losing a pet can be very intense. You may feel shaken, oppressed, exhausted or disconnected from yourself. The body and emotions sometimes seem to struggle to find their harmony again."
+                    ]
+                },
+                {
+                    "title": "What is energy?",
+                    "paragraphs": [
+                        "In Eastern traditions, energy plays an important role in the concept of well-being. It is traditionally associated with meridians and chakras, considered as pathways and centres for the circulation of energy in the body.",
+                        "According to this approach, intense emotions and life ordeals can be experienced as disruptions to this energetic balance. My work consists of supporting the flow of this energy, with respect for what you are feeling and going through."
+                    ]
+                },
+                {
+                    "title": "How does my support work?",
+                    "paragraphs": [
+                        "Inspired by various Eastern energy practices, my method offers you a moment of pause to reconnect with yourself, release tension and welcome your emotions. This session is entirely dedicated to you, allowing you to reconnect with yourself and approach your grief with greater calm.",
+                        "The goal is to offer you a space of relaxation and comfort, to help you move forward at your own pace and to keep a more peaceful memory of your companion. A session of around 30 minutes can give you this time for yourself.",
+                        "Each person experiences grief differently. There is no right or wrong way to feel loss, nor any imposed timeline for feeling better."
+                    ],
+                    "buttonText": "Book an appointment",
+                    "buttonLink": "/",
+                    "buttonTarget": "votre-seance"
+                }
+            ],
+            "testimonial": {
+                "title": "Sophie's testimonial",
+                "quote": "After Isabelle's session following the departure of Merlin, my cat, I felt my immense sadness ease. I was no longer oppressed, I felt strangely serene… As if I had accepted it. So be it.",
+                "note": "Each person experiences grief differently. I welcome you with kindness and without judgement to offer you a moment of gentleness in the midst of this difficult time."
+            }
+        },
+        "eczema-enfant": {
+            "title": "Eczema in children",
+            "subtitle": "A complementary approach to support your child",
+            "sections": [
+                {
+                    "paragraphs": [
+                        "Is your child suffering from eczema? They scratch day and night, the red patches itch, their sleep is disrupted… They are tired, irritable, and you no longer know how to help them find comfort.",
+                        "You may have already tried different solutions without achieving the relief you hoped for. What if you offered them complementary energy support?"
+                    ]
+                },
+                {
+                    "title": "Understanding and rebalancing energy",
+                    "paragraphs": [
+                        "My work is based on the principles of Eastern medicine, according to which energy flows throughout the body and contributes to its balance. These approaches also place great importance on emotions.",
+                        "A difficult emotion can sometimes be accompanied by physical manifestations and tension. That is why I am not only interested in the physical manifestation of your child's discomfort, but also in their energetic and emotional balance."
+                    ]
+                },
+                {
+                    "title": "How can I support your child?",
+                    "paragraphs": [
+                        "During the session, I carry out an energy diagnosis which allows me to explore energetic imbalances and any emotions associated with their situation. I can then direct my work towards the elements that emerge from this assessment.",
+                        "My energy care then aims to support the release of these emotions and to promote the circulation of energy throughout the body. The goal of this support is to help your child regain better balance and greater well-being.",
+                        "Each child is unique and responds in their own way. My support complements medical care, which is essential in managing eczema."
+                    ],
+                    "buttonText": "Book an appointment",
+                    "buttonLink": "/",
+                    "buttonTarget": "votre-seance"
+                }
+            ],
+            "testimonial": {
+                "title": "A mother's testimonial",
+                "quote": "My 4-year-old daughter had been suffering from eczema for a few months and had seen quite a few professionals without it disappearing. It only took one treatment to relieve her. Moreover, Isabelle is very welcoming, very caring and quickly made my little one feel at ease.",
+                "note": "This testimonial reflects the experience of this mother and her daughter. I work with children with particular attention to their sensitivity, in a reassuring, caring environment adapted to their age."
+            }
+        }
     }
   },
     "footer": {

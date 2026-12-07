@@ -26,40 +26,55 @@ const Header = ({ menu, overflowMenu, flattenMenu, t, logoId = "home", logoSrc, 
     return () => window.removeEventListener('resize', handleResize);
   }, []);
 
-  // Track scrolling
+  // Reset active nav item when leaving home
   useEffect(() => {
-    const handleScroll = () => {
-      if (window.scrollY < 650) {
-        setIsScrolling(false);
-      } else {
-        setIsScrolling(window.scrollY > 5);
-      }
-    };
+    if (location.pathname !== '/') setActiveTarget('');
+  }, [location.pathname]);
+
+  // Track scrolling — seuil bas sur les pages sans hero (pas la home)
+  const scrollThreshold = location.pathname === '/'
+    ? 650
+    : location.pathname.startsWith('/domaines-de-soins/')
+      ? 10
+      : 80;
+
+  useEffect(() => {
+    const handleScroll = () => setIsScrolling(window.scrollY > scrollThreshold);
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
-  }, []);
+  }, [scrollThreshold]);
 
   const toggleMenu = () => {
     if (isMobile) setIsMenuOpen(!isMenuOpen);
+  };
+
+  const handleLogoClick = (e) => {
+    setActiveTarget('');
+    setIsMenuOpen(false);
+    handleLogoNavigation(e, location.pathname, navigate, logoItem.path);
   };
 
   // Desktop link handler
   const handleDesktopClick = (e, item) => {
     setActiveTarget(item.id);
 
-    if (item.target && location.pathname === '/') {
+    if (item.target) {
       e.preventDefault();
-      const el = document.getElementById(item.id);
-      if (el) {
-        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        window.history.replaceState(null, "", `#${item.id}`);
+      if (location.pathname === '/') {
+        const el = document.getElementById(item.id);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          window.history.replaceState(null, "", `#${item.id}`);
+        }
+      } else {
+        navigate('/', { state: { scrollTo: item.id } });
       }
     }
   };
 
   return (
     <header className={`header ${isScrolling && !isMobile ? 'scrolled' : ''}`}>
-      <div className="logo-container" onClick={(e) => handleLogoNavigation(e, location.pathname, navigate, logoItem.path)}>
+      <div className="logo-container" onClick={handleLogoClick}>
         <img src={logoSrc} alt="Logo" className={`logo ${isScrolling && !isMobile ? 'scrolled' : ''}`} />
       </div>
 

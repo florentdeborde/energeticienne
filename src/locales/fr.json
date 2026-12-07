@@ -1,4 +1,4 @@
-{  "menu": {
+﻿{  "menu": {
     "domaines-de-soins": "Domaines de soins",
     "qui-suis-je": "Qui suis-je ?",
     "seance": "Modalité des séances",
@@ -35,13 +35,15 @@
                 "target":"domaines-de-soins",
                 "items": [
                     { "text": "Vous sentir bien", "color": "#9ACDFF" },
-                    { "text": "Retrouver votre énergie", "color": "#76D7C4" },
+                    { "text": "Retrouver votre énergie", "color": "#76D7C4", "link": "/domaines-de-soins/retrouver-son-energie" },
                     { "text": "Apaiser vos émotions douloureuses", "color": "#9ACDFF" },
                     { "text": "Vous libérez de vos stress et angoisses", "color": "#FFAAA5" },
                     { "text": "Vous libérez de vos colères", "color": "#9ACDFF" },
                     { "text": "Dormir sereinement", "color": "#76D7C4" },
                     { "text": "Réaliser vos projets", "color": "#76D7C4" },
-                    { "text": "Apaiser vos douleurs chroniques", "color": "#9ACDFF" }
+                    { "text": "Apaiser vos douleurs chroniques", "color": "#9ACDFF", "link": "/domaines-de-soins/maladie-chronique" },
+                    { "text": "Perte d'un animal", "color": "#FFAAA5", "link": "/domaines-de-soins/perdre-un-animal" },
+                    { "text": "Eczéma chez l'enfant", "color": "#9ACDFF", "link": "/domaines-de-soins/eczema-enfant" }
                   ]
             },
             "featureSectionWia": {
@@ -174,6 +176,163 @@
                 "image": "/images/site/article/article-20260501.jpg"
             }
         ]
+    },
+    "domaineNavTitle": "Domaines de soins",
+    "domaineCtaTitle": "Prête à vous accompagner",
+    "domaineCtaText": "Réservez votre séance.",
+    "domaineCtaBtn": "Prendre rendez-vous",
+    "domaineChapterIntro": "Introduction",
+    "domaineNav": [
+        { "slug": "maladie-chronique", "label": "Maladie chronique" },
+        { "slug": "retrouver-son-energie", "label": "Retrouver son énergie" },
+        { "slug": "perdre-un-animal", "label": "Perte d'un animal" },
+        { "slug": "eczema-enfant", "label": "Eczéma chez l'enfant" }
+    ],
+    "domaineDetail": {
+        "maladie-chronique": {
+            "title": "Maladie chronique",
+            "subtitle": "Prendre soin de soi autrement",
+            "sections": [
+                {
+                    "paragraphs": [
+                        "Vous vivez avec une maladie chronique, des douleurs persistantes ou des difficultés qui pèsent sur votre quotidien ? Malgré les soins et les différentes approches que vous avez essayés, vous ressentez toujours le besoin de retrouver plus de confort et de sérénité ?",
+                        "Je vous propose un accompagnement énergétique personnalisé pour vous aider à prendre soin de vous autrement et à favoriser votre mieux-être."
+                    ]
+                },
+                {
+                    "title": "L'énergie, qu'est-ce que c'est ?",
+                    "paragraphs": [
+                        "Dans les traditions énergétiques orientales, l'énergie est considérée comme une force qui anime le corps et participe à son équilibre. Elle circule dans l'ensemble du corps, un peu comme le sang dans le réseau sanguin. Les méridiens sont décrits comme les grandes voies de circulation de cette énergie, tandis que les chakras sont considérés comme des centres énergétiques.",
+                        "Selon cette approche, une circulation harmonieuse de l'énergie contribue à un sentiment d'équilibre et de bien-être."
+                    ]
+                },
+                {
+                    "title": "Qu'est-ce qui peut perturber cette circulation ?",
+                    "paragraphs": [
+                        "Les événements de la vie peuvent nous marquer, parfois durablement. Un choc émotionnel, une expérience difficile, un traumatisme ou encore certaines émotions que nous avons du mal à accueillir peuvent laisser une empreinte dans notre vécu.",
+                        "Ces expériences peuvent affecter notre équilibre émotionnel et notre manière de nous sentir au quotidien."
+                    ]
+                },
+                {
+                    "title": "Comment se déroule mon accompagnement ?",
+                    "paragraphs": [
+                        "Grâce aux différentes techniques énergétiques que j'ai apprises, issues notamment des traditions balinaise, chinoise, tibétaine et indienne, je vous propose un bilan énergétique et un rééquilibrage adapté à vos besoins.",
+                        "En fonction de votre situation, je choisis les techniques qui me semblent les plus appropriées à votre accompagnement. Mon intention est de vous offrir un temps pour vous, de favoriser une sensation d'équilibre et de vous aider à retrouver davantage de sérénité dans votre quotidien.",
+                        "Chaque personne étant unique, l'accompagnement est personnalisé et se déroule dans le respect de votre vécu et de vos besoins. Cette démarche s'inscrit en complément de votre suivi médical, sans s'y substituer."
+                    ],
+                    "buttonText": "Prendre rendez-vous",
+                    "buttonLink": "/",
+                    "buttonTarget": "votre-seance"
+                }
+            ]
+        },
+        "retrouver-son-energie": {
+            "title": "Retrouver son énergie",
+            "subtitle": "Et si vous preniez un moment pour vous retrouver ?",
+            "sections": [
+                {
+                    "paragraphs": [
+                        "Vous avez l'impression de fonctionner au ralenti ? Vous vous sentez fatigué(e), vidé(e), parfois sans raison apparente. Ce qui vous faisait plaisir auparavant vous attire moins. Vous avez du mal à retrouver votre élan, votre motivation ou simplement le plaisir des petites choses du quotidien.",
+                        "Vous ressentez peut-être le besoin de faire une pause, de vous recentrer et de prendre soin de vous. Je vous propose un accompagnement énergétique personnalisé, dans un espace d'écoute, de douceur et de bienveillance."
+                    ]
+                },
+                {
+                    "title": "L'énergie : une autre façon d'aborder le bien-être",
+                    "paragraphs": [
+                        "Dans les traditions énergétiques orientales, l'énergie est considérée comme une force qui participe à l'équilibre global de la personne. Les méridiens, les chakras et la circulation énergétique constituent des repères importants dans différentes traditions, notamment chinoise et indienne.",
+                        "Dans cette vision, les expériences de vie, les émotions et les périodes difficiles peuvent être abordées comme autant d'éléments susceptibles de fragiliser notre équilibre intérieur. Le rééquilibrage énergétique s'inscrit dans cette approche globale de la personne. Il invite à prendre un temps pour soi, à être à l'écoute de ses ressentis et à retrouver un sentiment d'harmonie."
+                    ]
+                },
+                {
+                    "title": "Quand les événements de la vie laissent des traces",
+                    "paragraphs": [
+                        "Un choc émotionnel, une épreuve difficile, une période de stress ou des émotions que l'on a du mal à accueillir peuvent parfois continuer à nous peser longtemps après les faits. Il n'est pas toujours facile de comprendre ce qui nous fatigue, ce qui nous freine ou ce qui nous empêche d'avancer sereinement.",
+                        "Lors de nos échanges, je vous accompagne dans l'exploration de votre ressenti, avec respect et sans jugement. Nous prenons le temps d'identifier ce qui vous préoccupe et de rechercher ensemble une approche adaptée à vos besoins."
+                    ]
+                },
+                {
+                    "title": "Un accompagnement adapté à votre histoire",
+                    "paragraphs": [
+                        "Au fil de mes apprentissages, j'ai découvert différentes pratiques issues des traditions énergétiques balinaise, chinoise, tibétaine et indienne. Ces enseignements me permettent de vous proposer un accompagnement personnalisé, en choisissant les techniques les plus adaptées à votre demande.",
+                        "Chaque séance est un moment privilégié pour vous recentrer, accueillir vos ressentis et vous accorder une attention que le quotidien ne permet pas toujours de prendre. Mon approche repose sur l'écoute, la bienveillance et le respect de votre rythme.",
+                        "Le rééquilibrage énergétique est une pratique de bien-être complémentaire. Il ne remplace pas un diagnostic ni un suivi médical. En cas de fatigue persistante ou inhabituelle, il est important d'en rechercher également la cause auprès d'un professionnel de santé."
+                    ],
+                    "buttonText": "Prendre rendez-vous",
+                    "buttonLink": "/",
+                    "buttonTarget": "votre-seance"
+                }
+            ]
+        },
+        "perdre-un-animal": {
+            "title": "Perte d'un animal de compagnie",
+            "subtitle": "Un accompagnement énergétique pour traverser le deuil de votre compagnon",
+            "sections": [
+                {
+                    "paragraphs": [
+                        "Vous venez de perdre votre animal de compagnie. Vous ressentez une immense tristesse, son absence vous est insupportable et vous avez du mal à accepter cette séparation. Votre compagnon partageait votre quotidien, vos joies, vos habitudes et parfois vos moments les plus difficiles. Son départ laisse un vide immense, et il peut être difficile de retrouver votre équilibre.",
+                        "Le chagrin lié à la perte d'un animal peut être très intense. Il arrive que l'on se sente bouleversé, oppressé, épuisé ou comme déconnecté de soi-même. Le corps et les émotions semblent parfois avoir du mal à retrouver leur harmonie."
+                    ]
+                },
+                {
+                    "title": "L'énergie, qu'est-ce que c'est ?",
+                    "paragraphs": [
+                        "Dans les traditions orientales, l'énergie occupe une place importante dans la conception du bien-être. Elle est traditionnellement associée aux méridiens et aux chakras, considérés comme des voies et des centres de circulation de l'énergie dans le corps.",
+                        "Selon cette approche, les émotions intenses et les épreuves de la vie peuvent être vécues comme des perturbations de cet équilibre énergétique. Mon travail consiste à accompagner la circulation de cette énergie, dans le respect de votre ressenti et de ce que vous traversez."
+                    ]
+                },
+                {
+                    "title": "Comment se déroule mon accompagnement ?",
+                    "paragraphs": [
+                        "Inspirée de différentes pratiques énergétiques orientales, ma méthode vous propose un temps de pause pour vous recentrer, relâcher les tensions et accueillir vos émotions. Cette séance est un moment qui vous est entièrement consacré, dans lequel vous pouvez prendre le temps de vous reconnecter à vous-même et d'aborder votre chagrin avec davantage de calme.",
+                        "L'objectif est de vous offrir un espace de détente et de réconfort, afin de vous aider à avancer à votre rythme et à conserver un souvenir plus apaisé de votre compagnon ou de votre compagne. Une séance d'environ 30 minutes peut vous permettre de vous accorder ce temps pour vous.",
+                        "Chaque personne vit son deuil différemment. Il n'y a ni bonne ni mauvaise manière de ressentir la perte, ni de délai imposé pour aller mieux."
+                    ],
+                    "buttonText": "Prendre rendez-vous",
+                    "buttonLink": "/",
+                    "buttonTarget": "votre-seance"
+                }
+            ],
+            "testimonial": {
+                "title": "Le témoignage de Sophie",
+                "quote": "Suite à la séance d'Isabelle après le départ de Merlin, mon chat, j'ai senti que mon immense tristesse s'apaisait. Je n'étais plus oppressée, je me suis sentie étrangement sereine… Comme si j'acceptais. Qu'il en soit ainsi.",
+                "note": "Chaque personne vit son deuil différemment. Je vous accueille avec bienveillance et sans jugement pour vous offrir une parenthèse de douceur au cœur de cette période difficile."
+            }
+        },
+        "eczema-enfant": {
+            "title": "Eczéma chez l'enfant",
+            "subtitle": "Une autre approche pour l'accompagner",
+            "sections": [
+                {
+                    "paragraphs": [
+                        "Votre enfant souffre d'eczéma ? Il se gratte jour et nuit, ses plaques rouges le démangent, son sommeil est perturbé… Il est fatigué, irritable et vous ne savez plus comment l'aider à retrouver son confort.",
+                        "Vous avez peut-être déjà essayé différentes solutions sans obtenir le soulagement espéré. Et si vous lui proposiez un accompagnement énergétique complémentaire ?"
+                    ]
+                },
+                {
+                    "title": "Comprendre et rééquilibrer l'énergie",
+                    "paragraphs": [
+                        "Mon travail repose sur les principes des médecines orientales, selon lesquels l'énergie circule dans tout le corps et participe à son équilibre. Ces approches accordent également une grande importance aux émotions.",
+                        "Une émotion difficile à vivre peut parfois s'accompagner de manifestations physiques et de tensions. C'est pourquoi je ne m'intéresse pas uniquement à la manifestation physique de l'inconfort de votre enfant, mais également à son équilibre énergétique et émotionnel."
+                    ]
+                },
+                {
+                    "title": "Comment puis-je accompagner votre enfant ?",
+                    "paragraphs": [
+                        "Lors de la séance, je réalise un diagnostic énergétique qui me permet d'explorer les déséquilibres énergétiques et les éventuelles émotions associées à sa problématique. Je peux ainsi orienter mon travail vers les éléments qui ressortent de ce bilan.",
+                        "Mes soins énergétiques visent ensuite à accompagner la libération de ces émotions et à favoriser la remise en circulation de l'énergie dans l'ensemble du corps. L'objectif de cet accompagnement est d'aider votre enfant à retrouver un meilleur équilibre et davantage de bien-être.",
+                        "Chaque enfant est unique et réagit à sa manière. Mon accompagnement s'inscrit en complément des soins médicaux, indispensables à la prise en charge de l'eczéma."
+                    ],
+                    "buttonText": "Prendre rendez-vous",
+                    "buttonLink": "/",
+                    "buttonTarget": "votre-seance"
+                }
+            ],
+            "testimonial": {
+                "title": "Le témoignage d'une maman",
+                "quote": "Ma fille de 4 ans souffrait d'eczéma depuis quelques mois et avait rencontré pas mal de professionnels et autres sans que cela disparaisse. Il a suffi d'un soin pour lui enlever le mal. De plus, Isabelle est très accueillante, très bienveillante et a su mettre à l'aise ma petite rapidement.",
+                "note": "Ce témoignage illustre l'expérience vécue par cette maman et sa fille. J'accompagne les enfants avec une attention particulière à leur sensibilité, dans un cadre rassurant, bienveillant et adapté à leur âge."
+            }
+        }
     }
 },
     "footer": {
